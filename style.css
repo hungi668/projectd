@@ -1,0 +1,404 @@
+body{
+    background-color: rgb(255, 255, 255);  
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    text-align: center;
+    padding-top: 10px;
+}
+
+.newrow {
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start; /* horizontlly*/
+}
+
+.bdivs { /*all button divs*/
+    display: flex;
+    flex-direction: row;
+    justify-content:center; /* horizontlly*/
+    align-items:center; /* vertically*/
+    margin: 20px;
+    gap: 20px;
+}
+
+@media screen and (max-width: 1250px) {
+    .bdivs{
+        flex-direction: column;
+    }
+}
+
+.bdiv{ /*all divs for each button*/
+    height: 150px;
+    width: 250px;
+    background-color: rgb(221, 221, 221);
+    display: flex;
+    justify-content: center; /*center horizontlly*/
+    align-items: center; /*center vertically*/
+    flex-direction: column;
+    border-radius: 10%;
+    box-shadow: 1px 1px 5px #35353515;
+
+
+}
+
+.b1{ /*blue button*/
+    color: white;
+    background-color: blue;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+}
+
+.b2{
+    color: white;
+    background-color: rgb(81, 81, 255);
+    border: 4px solid rgb(122, 136, 246);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+.b3{
+    color: white;
+    background-color: blue;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    filter: drop-shadow(2px 2px 5px rgb(109, 118, 219));
+
+    
+}
+
+.b4{
+    color: white;
+    background-color: rgb(2, 2, 168);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+}
+
+.b5{
+    color: grey;
+    background-color: rgb(179, 179, 179);
+    border: 2px solid #808080;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+}
+
+.b6{ color: white;
+    background-color: blue;
+    border: none;
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+}
+
+.b7{
+    color: white;
+    background-color: rgb(81, 81, 255);
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    border: 4px solid rgb(122, 136, 246);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+.b8{
+    color: white;
+    background-color: blue;
+    border: none;
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    filter: drop-shadow(2px 2px 5px rgb(109, 118, 219));
+
+    
+}
+
+.b9{
+    color: white;
+    background-color: rgb(2, 2, 168);
+    border: none;
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+}
+
+.b10{
+    color: grey;
+    background-color: rgb(179, 179, 179);
+    border: 2px solid grey;
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+}
+
+
+.b11{ color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 3px 18px 15px 18px;
+}
+.b11 img{
+    padding: 12px 10px 0px 0px;
+    width: 20px;
+    height: 20px;
+}
+
+.b11 p{
+    padding: 12px 0px 0px 0px;
+    margin: 0px;
+}
+
+.b12{
+    color: white;
+    background-color: rgb(81, 81, 255);
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    border: 4px solid rgb(122, 136, 246);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 3px 18px 15px 18px;
+}
+
+.b12 img{
+    padding: 12px 10px 0px 0px;
+    width: 20px;
+    height: 20px;
+}
+
+.b12 p{
+    padding: 12px 0px 0px 0px;
+    margin: 0px;
+}
+
+.b13{
+    color: white;
+    background-color: blue;
+    border: none;
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    filter: drop-shadow(2px 2px 5px rgb(109, 118, 219));
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 3px 18px 15px 18px;
+}
+
+.b13 img{
+    padding: 12px 10px 0px 0px;
+    width: 20px;
+    height: 20px;
+}
+
+.b13 p{
+    padding: 12px 0px 0px 0px;
+    margin: 0px;
+}
+
+
+.b14{
+    color: white;
+    background-color: rgb(2, 2, 168);
+    border: none;
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 3px 18px 15px 18px;
+}
+
+.b14 img{
+    padding: 12px 10px 0px 0px;
+    width: 20px;
+    height: 20px;
+}
+
+.b14 p{
+    padding: 12px 0px 0px 0px;
+    margin: 0px;
+}
+
+
+.b15{
+    color: grey;
+    background-color: rgb(179, 179, 179);
+    border: 2px solid grey;
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 3px 18px 15px 18px;
+}
+.b15 img{
+    padding: 12px 10px 0px 0px;
+    width: 20px;
+    height: 20px;
+}
+
+.b15 p{
+    padding: 12px 0px 0px 0px;
+    margin: 0px;
+}
+
+.b16{
+    color: blue;
+    border: 2px solid blue;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+
+
+.b17{
+    color: blue;
+    border: 2px solid blue;
+    background-color: rgb(185, 185, 255);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+
+.b18{
+    color: blue;
+    border: 2px solid blue;
+    background-color: rgb(185, 185, 255);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    filter: drop-shadow(2px 2px 5px rgb(109, 118, 219));
+
+}
+
+
+
+.b19{
+    color: rgb(255, 255, 255);
+    border: 2px solid blue;
+    background-color: rgb(95, 95, 255);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+
+
+.b20{
+    color: grey;
+    border: 2px solid grey;
+    background-color: rgb(194, 194, 194);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+
+
+.b21{
+    color: blue;
+    border: 2px solid blue;
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+
+
+.b22{
+    color: blue;
+    border: 2px solid #0000ff;
+    background-color: rgb(185, 185, 255);
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+.b23{
+    color: blue;
+    border: 2px solid blue;
+    background-color: rgb(185, 185, 255);
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    filter: drop-shadow(2px 2px 5px rgb(109, 118, 219));
+
+}
+
+
+
+.b24{
+    color: rgb(255, 255, 255);
+    border: 2px solid blue;
+    background-color: rgb(95, 95, 255);
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+
+}
+
+
+.b25{
+    color: grey;
+    border: 2px solid grey;
+    background-color: rgb(194, 194, 194);
+    padding: 12px 32px 8px 32px;
+    border-radius: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+}
+
+.img-demo{
+    width: 450px;
+    margin: 10px;
+    padding: 10px;
+
+}
+
+.img-figma{
+    width: 550px;
+    margin: 10px;
+    padding: 10px;
+}
